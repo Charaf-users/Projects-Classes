@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22528B3C-3287-4990-99A2-2813BA9FF6A3}|ClsString.vcxproj|C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\ClsPeriod.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{22528B3C-3287-4990-99A2-2813BA9FF6A3}|ClsString.vcxproj|solutionrelative:ClsPeriod.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22528B3C-3287-4990-99A2-2813BA9FF6A3}|ClsString.vcxproj|C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\ClsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{22528B3C-3287-4990-99A2-2813BA9FF6A3}|ClsString.vcxproj|solutionrelative:ClsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22528B3C-3287-4990-99A2-2813BA9FF6A3}|ClsString.vcxproj|C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{22528B3C-3287-4990-99A2-2813BA9FF6A3}|ClsString.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22528B3C-3287-4990-99A2-2813BA9FF6A3}|ClsString.vcxproj|C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\ClsString.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{22528B3C-3287-4990-99A2-2813BA9FF6A3}|ClsString.vcxproj|solutionrelative:ClsString.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClsPeriod.h",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\ClsPeriod.h",
+              "RelativeDocumentMoniker": "ClsPeriod.h",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\ClsPeriod.h",
+              "RelativeToolTip": "ClsPeriod.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-16T12:52:02.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClsDate.h",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\ClsDate.h",
+              "RelativeDocumentMoniker": "ClsDate.h",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\ClsDate.h",
+              "RelativeToolTip": "ClsDate.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-15T11:18:29.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClsString.h",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\ClsString.h",
+              "RelativeDocumentMoniker": "ClsString.h",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\ClsString.h",
+              "RelativeToolTip": "ClsString.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-11T14:56:38.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\Desktop\\Projet-ClsString\\ClsString\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T14:46:33.323Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

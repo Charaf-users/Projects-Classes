@@ -1,0 +1,26 @@
+﻿  main.cpp
+C:\Users\charaf eddine jador\Desktop\Projet-ClsString\ClsString\ClsString.h(43,25): warning C4267: 'return' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'main.cpp')
+  
+C:\Users\charaf eddine jador\Desktop\Projet-ClsString\ClsString\ClsString.h(48,29): warning C4267: 'return' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'main.cpp')
+  
+C:\Users\charaf eddine jador\Desktop\Projet-ClsString\ClsString\ClsString.h(60,30): warning C4267: '=' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'main.cpp')
+  
+C:\Users\charaf eddine jador\Desktop\Projet-ClsString\ClsString\ClsString.h(197,29): warning C4267: 'return' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'main.cpp')
+  
+C:\Users\charaf eddine jador\Desktop\Projet-ClsString\ClsString\ClsString.h(328,30): warning C4267: '=' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'main.cpp')
+  
+C:\Users\charaf eddine jador\Desktop\Projet-ClsString\ClsString\ClsString.h(376,22): warning C4267: 'initialisation' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'main.cpp')
+  
+C:\Users\charaf eddine jador\Desktop\Projet-ClsString\ClsString\ClsDate.h(988,15): warning C4267: 'initialisation' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'main.cpp')
+  
+C:\Users\charaf eddine jador\Desktop\Projet-ClsString\ClsString\ClsDate.h(991,19): warning C4267: '=' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'main.cpp')
+  
+  ClsString.vcxproj -> C:\Users\charaf eddine jador\Desktop\Projet-ClsString\ClsString\x64\Debug\ClsString.exe
